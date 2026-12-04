@@ -10,11 +10,11 @@ Repositorio técnico con los archivos nativos de modelado tridimensional, planos
 - **Rediseño aplicado:** Aumento del diámetro de contacto en la punta de la garra de $d_1 = 2{,}00\text{ mm}$ ($n = 0{,}77$) a $d_1 = 5{,}00\text{ mm}$ ($n = 1{,}22$) y optimización de la manivela a acero AISI 1020 107 HR ($n = 7{,}41$ con una mano).
 
 ## Contenido del repositorio
-- **`Releases` (`empaquete.zip`):** Paquete completo *Pack and Go* de Autodesk Inventor con el proyecto (`.ipj`), ensamble principal (`.iam`), piezas individuales (`.ipt`) y estudio estático FEA configurado.
+- **`Releases` (`CAD_&_Simulación.zip`):** Paquete completo *Pack and Go* de Autodesk Inventor con el proyecto (`.ipj`), ensamble principal (`.iam`), piezas individuales (`.ipt`) y estudio estático FEA configurado.
 - **`Planos_de_extractor.pdf`:** Cuatro hojas de planos de fabricación y ensamble con tolerancias ISO H8/f7 y lista de piezas.
 
 ## Instrucciones de apertura en Autodesk Inventor
-1. Descargar `empaquete.zip` desde la sección **Releases** y descomprimir la carpeta completa sin alterar su estructura interna.
+1. Descargar `CAD_&_Simulació.zip` desde la sección **Releases** y descomprimir la carpeta completa sin alterar su estructura interna.
 2. Abrir Autodesk Inventor y activar el archivo de proyecto (`.ipj`) incluido en la carpeta descomprimida.
 3. Abrir el ensamble principal (`Ensamble.iam`) y acceder al entorno **Análisis de tensión (Stress Analysis)** para inspeccionar contactos (*Bonded*, *Sliding/No Separation*, *Separation*), malla y resultados de Von Mises y coeficiente de seguridad.
 
